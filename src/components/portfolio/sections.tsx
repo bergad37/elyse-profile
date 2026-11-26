@@ -356,12 +356,13 @@ export function About() {
     <section id="about" className="section">
       <div className="site-container">
         <div className="about-grid">
-          <div className="portrait-placeholder">
+          <div className={`portrait-placeholder ${profile.photoUrl ? 'portrait-loaded' : ''}`}>
             {profile.photoUrl ? (
               <img
                 src={profile.photoUrl}
                 alt="Mutaganda Elysee"
-                className="h-full w-full object-cover"
+                className="portrait-image"
+                loading="lazy"
               />
             ) : (
               <>
@@ -406,7 +407,7 @@ export function About() {
               </Button>
               {profile.cvUrl && (
                 <Button asChild variant="link" className="p-0">
-                  <a href={profile.cvUrl} download>
+                  <a href={profile.cvUrl} download="Mutaganda_Elysee_CV.pdf">
                     <Download />
                     View My CV
                   </a>

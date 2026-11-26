@@ -1,3 +1,6 @@
+import portraitAsset from '@/assets/mutaganda-elysee-portrait.jpg.asset.json';
+import cvAsset from '@/assets/mutaganda-elysee-cv.pdf.asset.json';
+
 export const profile = {
   name: "Mutaganda Elysee",
   title: "Software Developer & Solutions Consultant",
@@ -5,8 +8,8 @@ export const profile = {
   github: "https://github.com/M-Elysee",
   linkedin: "https://www.linkedin.com/in/mutagandaelysee",
   email: "mutagandaelysee2@gmail.com",
-  cvUrl: "",
-  photoUrl: "",
+  cvUrl: cvAsset.url,
+  photoUrl: portraitAsset.url,
   availability: "Let’s discuss your next project",
 };
 export const navigation = [

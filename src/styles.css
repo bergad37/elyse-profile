@@ -914,6 +914,25 @@ html {
   font-weight: 800;
   color: var(--border);
 }
+.portrait-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+}
+.portrait-loaded .portrait-label {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 17px 22px;
+  background: var(--hero);
+  color: var(--hero-foreground);
+}
+.portrait-loaded .portrait-label span {
+  color: var(--hero-muted);
+}
 .portrait-label {
   position: absolute;
   left: 25px;
