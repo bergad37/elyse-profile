@@ -933,6 +933,9 @@ html {
 .portrait-loaded .portrait-label span {
   color: var(--hero-muted);
 }
+.portrait-placeholder.portrait-loaded {
+  aspect-ratio: 1 / 1.15;
+}
 .portrait-label {
   position: absolute;
   left: 25px;
