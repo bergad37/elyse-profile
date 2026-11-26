@@ -51,6 +51,7 @@ import {
   type Inquiry,
 } from "@/lib/portfolio";
 import { ProjectVisual, TechnologyScene, TechnologyStrip } from "./visuals";
+import avatarAsset from "@/assets/mutaganda-elysee-avatar.png.asset.json";
 
 const serviceIcons = {
   crm: Users,
@@ -79,8 +80,8 @@ export function Header() {
     <header className="site-header">
       <div className="site-container header-inner">
         <a href="#home" className="brand" aria-label="Mutaganda Elysee home">
-          <span className="brand-mark">
-            ME<span className="sr-only">.</span>
+          <span className="brand-mark" aria-hidden="true">
+            <img src={avatarAsset.url} alt="" className="brand-photo" />
           </span>
           <span>
             Mutaganda Elysee<span className="text-primary">.</span>

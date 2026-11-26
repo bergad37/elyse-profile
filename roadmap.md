@@ -4,4 +4,5 @@
 - [x] Verify desktop/mobile interactions and tests.
 - [x] Connect supplied professional email to inquiries.
 - [x] Add supplied professional photo and downloadable CV.
+- [x] Use the supplied portrait for the browser tab icon and header logo mark.
 - [ ] Add sitemap (awaiting a published public URL).
