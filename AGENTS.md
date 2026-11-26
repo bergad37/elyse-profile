@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio architecture
+- Keep editable portfolio facts in `src/lib/portfolio.ts`, and reusable sections in `src/components/portfolio/`; this keeps content updates separate from presentation.
+- Use one scrolling index route and accessible project dialogs, as explicitly requested; section anchors are intentional.
+- Inquiry submission prepares an email only when a real contact address is configured; never imply delivery from the browser.
