@@ -1,16 +1,8 @@
-# Screenshot Match
+# Personal Portfolio Website
 
-Implement exactly the screenshot and nothing else
+A professional portfolio website showcasing my work as a Software Developer and Solutions Consultant, with a focus on Microsoft Dynamics 365, Power Platform, custom software development, and business application solutions.
 
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/2360e6d5-854d-4dff-a4e5-8a1ac8168f7b).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+The portfolio highlights my technical skills, professional experience, selected projects, and the services I offer. It is designed to connect with businesses looking for practical technology solutions as well as employers interested in my technical background.
 
 ## Development
 
