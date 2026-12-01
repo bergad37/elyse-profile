@@ -1,14 +1,11 @@
 import { useEffect, useState, type FormEvent } from "react";
 import {
   ArrowDown,
-  ArrowRight,
   ArrowUpRight,
   Braces,
   Check,
-  ChevronRight,
   Code2,
   Download,
-  ExternalLink,
   GitBranch,
   Github,
   GraduationCap,
@@ -57,6 +54,7 @@ const serviceIcons = {
   integration: Network,
   consulting: Lightbulb,
 };
+
 export function Header() {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState("home");
@@ -119,6 +117,7 @@ export function Header() {
     </header>
   );
 }
+
 export function Hero() {
   return (
     <>
@@ -166,6 +165,7 @@ export function Hero() {
     </>
   );
 }
+
 function SectionHeading({
   eyebrow,
   title,
@@ -185,6 +185,7 @@ function SectionHeading({
     </div>
   );
 }
+
 export function Services() {
   return (
     <section id="services" className="section">
@@ -240,6 +241,7 @@ export function Services() {
     </section>
   );
 }
+
 export function Projects() {
   return (
     <section id="projects" className="section section-soft">
@@ -327,6 +329,7 @@ export function Projects() {
     </section>
   );
 }
+
 export function Process() {
   return (
     <section id="process" className="section process-section">
@@ -349,12 +352,13 @@ export function Process() {
     </section>
   );
 }
+
 export function About() {
   return (
     <section id="about" className="section">
       <div className="site-container">
         <div className="about-grid">
-          <div className={`portrait-placeholder ${profile.photoUrl ? 'portrait-loaded' : ''}`}>
+          <div className={`portrait-placeholder ${profile.photoUrl ? "portrait-loaded" : ""}`}>
             {profile.photoUrl ? (
               <img
                 src={profile.photoUrl}
@@ -442,6 +446,7 @@ export function About() {
     </section>
   );
 }
+
 export function Expertise() {
   return (
     <section className="section section-soft" id="expertise">
@@ -467,6 +472,7 @@ export function Expertise() {
     </section>
   );
 }
+
 export function Benefits() {
   const items = [
     {
@@ -510,6 +516,7 @@ export function Benefits() {
     </section>
   );
 }
+
 export function Contact() {
   const [status, setStatus] = useState<{ text: string; error: boolean } | null>(null);
   function submit(event: FormEvent<HTMLFormElement>) {
@@ -683,6 +690,7 @@ export function Contact() {
     </section>
   );
 }
+
 export function Footer() {
   return (
     <footer className="footer">

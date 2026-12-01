@@ -13,10 +13,8 @@ import {
 } from "@/components/portfolio/sections";
 import { profile } from "@/lib/portfolio";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
-  component: Index,
+  component: HomePage,
   head: () => ({
     meta: [
       { title: "Mutaganda Elysee | Software Developer & Dynamics 365 Solutions Consultant" },
@@ -60,8 +58,7 @@ export const Route = createFileRoute("/")({
   }),
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
+function HomePage() {
   return (
     <>
       <a

@@ -24,6 +24,7 @@ function WindowHeader({ title }: { title: string }) {
     </div>
   );
 }
+
 export function TechnologyScene() {
   return (
     <div
@@ -115,6 +116,7 @@ export function TechnologyScene() {
     </div>
   );
 }
+
 export function ProjectVisual({ id }: { id: string }) {
   return (
     <div
@@ -173,6 +175,7 @@ export function ProjectVisual({ id }: { id: string }) {
     </div>
   );
 }
+
 export function TechnologyStrip() {
   return (
     <div className="technology-strip">

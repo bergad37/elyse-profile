@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { prepareInquiry, profile, projects } from "@/lib/portfolio";
+
 const inquiry = {
   name: "Alex",
   email: "alex@example.com",
@@ -9,6 +10,7 @@ const inquiry = {
   budget: "",
   website: "",
 };
+
 describe("Truthful project inquiries", () => {
   it("addresses portfolio inquiries to the supplied professional email", () => {
     const result = prepareInquiry(inquiry, profile.email);

@@ -6,4 +6,5 @@
 - [x] Add supplied professional photo and downloadable CV.
 - [x] Use the supplied portrait for the browser tab icon and header logo mark.
 - [x] Remove the professional experience section.
+- [x] Clean up template boilerplate, unused components and packages without changing the site.
 - [ ] Add sitemap (awaiting a published public URL).

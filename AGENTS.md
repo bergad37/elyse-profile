@@ -33,3 +33,5 @@ use the editor.
 - Keep editable portfolio facts in `src/lib/portfolio.ts`, and reusable sections in `src/components/portfolio/`; this keeps content updates separate from presentation.
 - Use one scrolling index route and accessible project dialogs, as explicitly requested; section anchors are intentional.
 - Inquiry submission prepares an email only when a real contact address is configured; never imply delivery from the browser.
+- Keep only the UI primitives the portfolio renders (`button`, `dialog`) and their packages; add others when a feature needs them, so the repo carries no unused boilerplate.
+- Keep code comments and names tool-neutral; the `@lovable.dev/vite-tanstack-config` import, `window.__lovable*` hooks in `src/lib/error-reporting.ts`, `.lovable/` and the managed block above must stay because build, preview error reporting and sync depend on them.

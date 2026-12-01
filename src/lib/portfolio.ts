@@ -1,5 +1,5 @@
-import portraitAsset from '@/assets/mutaganda-elysee-portrait.jpg.asset.json';
-import cvAsset from '@/assets/mutaganda-elysee-cv.pdf.asset.json';
+import portraitAsset from "@/assets/mutaganda-elysee-portrait.jpg.asset.json";
+import cvAsset from "@/assets/mutaganda-elysee-cv.pdf.asset.json";
 
 export const profile = {
   name: "Mutaganda Elysee",
@@ -12,6 +12,7 @@ export const profile = {
   photoUrl: portraitAsset.url,
   availability: "Let’s discuss your next project",
 };
+
 export const navigation = [
   ["Home", "home"],
   ["Services", "services"],
@@ -20,6 +21,7 @@ export const navigation = [
   ["About", "about"],
   ["Contact", "contact"],
 ] as const;
+
 export const services = [
   {
     title: "Dynamics 365 & CRM Solutions",
@@ -92,6 +94,7 @@ export const services = [
     ],
   },
 ];
+
 export const projects = [
   {
     id: "shell",
@@ -145,6 +148,7 @@ export const projects = [
     ],
   },
 ];
+
 export const steps = [
   [
     "Discovery & requirements",
@@ -167,6 +171,7 @@ export const steps = [
     "Maintain, troubleshoot, and improve your solution as your business evolves.",
   ],
 ];
+
 export const skills = [
   [
     "Microsoft technologies",
@@ -213,6 +218,7 @@ export const skills = [
     ],
   ],
 ] as const;
+
 export const inquiryServices = [
   "Dynamics 365 Implementation",
   "Dynamics 365 Customization",
@@ -223,6 +229,7 @@ export const inquiryServices = [
   "Technical Consulting",
   "Other",
 ];
+
 export type Inquiry = {
   name: string;
   email: string;
@@ -232,6 +239,7 @@ export type Inquiry = {
   budget: string;
   website: string;
 };
+
 export function prepareInquiry(
   inquiry: Inquiry,
   email: string,
