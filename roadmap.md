@@ -5,4 +5,5 @@
 - [x] Connect supplied professional email to inquiries.
 - [x] Add supplied professional photo and downloadable CV.
 - [x] Use the supplied portrait for the browser tab icon and header logo mark.
+- [x] Remove the professional experience section.
 - [ ] Add sitemap (awaiting a published public URL).

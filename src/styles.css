@@ -1046,117 +1046,6 @@ html {
   font-size: 10px;
   color: var(--muted-foreground);
 }
-.experience-layout {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 60px;
-}
-.experience-company {
-  font-size: 23px;
-  font-weight: 700;
-}
-.experience-partner {
-  color: var(--muted-foreground);
-  font-size: 11px;
-  margin-block: 10px 19px;
-}
-.experience-label {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 9px;
-  background: var(--secondary);
-  padding: 7px 10px;
-  border-radius: 4px;
-  color: var(--primary);
-}
-.experience-list {
-  border-left: 1px solid var(--border);
-  padding-left: 30px;
-}
-.experience-entry {
-  position: relative;
-  padding-bottom: 31px;
-}
-.experience-entry::before {
-  content: "";
-  position: absolute;
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  left: -35px;
-  top: 7px;
-  background: var(--primary);
-  border: 2px solid var(--background);
-}
-.experience-entry h3 {
-  font-size: 17px;
-  font-weight: 700;
-}
-.experience-entry .subtitle {
-  font-size: 11px;
-  color: var(--primary);
-  margin-block: 7px 12px;
-}
-.experience-entry ul {
-  list-style: none;
-  padding: 0;
-  display: grid;
-  gap: 7px;
-  color: var(--muted-foreground);
-  font-size: 11px;
-  line-height: 1.8;
-}
-.experience-entry li::before {
-  content: "—";
-  margin-right: 8px;
-  color: var(--primary);
-}
-.metrics {
-  border-block: 1px solid var(--border);
-  margin-top: 25px;
-  padding-block: 30px;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-}
-.metric {
-  padding-inline: 30px;
-  border-right: 1px solid var(--border);
-}
-.metric:first-child {
-  padding-left: 0;
-}
-.metric:last-child {
-  border-right: 0;
-}
-.metric strong {
-  font-size: 42px;
-  color: var(--primary);
-  font-weight: 700;
-  display: block;
-}
-.metric span {
-  display: block;
-  font-size: 11px;
-  color: var(--muted-foreground);
-  line-height: 1.8;
-  margin-top: 7px;
-}
-.awards {
-  display: flex;
-  gap: 25px;
-  margin-top: 23px;
-  font-size: 10px;
-  color: var(--muted-foreground);
-}
-.awards span {
-  display: flex;
-  gap: 7px;
-  align-items: center;
-}
-.awards svg {
-  color: var(--primary);
-}
 .benefits-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -1515,10 +1404,6 @@ html {
   .skills-grid {
     grid-template-columns: 1fr 1fr;
   }
-  .experience-layout {
-    grid-template-columns: 1fr;
-    gap: 30px;
-  }
   .benefits-grid {
     grid-template-columns: 1fr 1fr;
   }
@@ -1616,22 +1501,6 @@ html {
   }
   .skills-grid {
     gap: 25px 18px;
-  }
-  .metrics {
-    gap: 14px;
-  }
-  .metric {
-    padding-inline: 10px;
-  }
-  .metric strong {
-    font-size: 32px;
-  }
-  .metric span {
-    font-size: 9px;
-  }
-  .awards {
-    flex-direction: column;
-    gap: 12px;
   }
   .benefits-grid {
     gap: 28px 23px;

@@ -18,7 +18,6 @@ export const navigation = [
   ["Projects", "projects"],
   ["How I Work", "process"],
   ["About", "about"],
-  ["Experience", "experience"],
   ["Contact", "contact"],
 ] as const;
 export const services = [
@@ -214,35 +213,6 @@ export const skills = [
     ],
   ],
 ] as const;
-export const experience = [
-  {
-    title: "Technical Support Engineer",
-    subtitle: "Enterprise applications & technical problem-solving",
-    items: [
-      "Supported global customers using Dynamics 365 Customer Engagement.",
-      "Investigated production issues, C# plugins, JavaScript customizations, Power Automate, and Dataverse.",
-      "Documented root causes and coordinated complex issues with Microsoft Engineering.",
-    ],
-  },
-  {
-    title: "Deputy Technical Lead",
-    subtitle: "Engineering mentorship & escalation management",
-    items: [
-      "Led and supported eight Dynamics 365 support engineers.",
-      "Mentored engineers, reviewed cases, and served as a primary technical escalation point.",
-      "Improved troubleshooting, knowledge sharing, backlog management, and service-level compliance.",
-    ],
-  },
-  {
-    title: "Acting Technical Lead",
-    subtitle: "Technical coordination & engineering leadership",
-    items: [
-      "Managed high-severity escalations and bridged technical and business teams.",
-      "Served as an escalation point for Microsoft production engineering.",
-      "Guided a newly established West Africa team through onboarding and operational transition.",
-    ],
-  },
-];
 export const inquiryServices = [
   "Dynamics 365 Implementation",
   "Dynamics 365 Customization",

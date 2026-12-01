@@ -3,7 +3,6 @@ import {
   About,
   Benefits,
   Contact,
-  Experience,
   Expertise,
   Footer,
   Header,
@@ -79,7 +78,6 @@ function Index() {
         <Process />
         <About />
         <Expertise />
-        <Experience />
         <Benefits />
         <Contact />
       </main>

@@ -3,9 +3,7 @@ import {
   ArrowDown,
   ArrowRight,
   ArrowUpRight,
-  Award,
   Braces,
-  BriefcaseBusiness,
   Check,
   ChevronRight,
   Code2,
@@ -39,7 +37,6 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import {
-  experience,
   inquiryServices,
   navigation,
   prepareInquiry,
@@ -465,83 +462,6 @@ export function Expertise() {
               </div>
             </div>
           ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-export function Experience() {
-  return (
-    <section className="section" id="experience">
-      <div className="site-container">
-        <SectionHeading
-          eyebrow="Professional experience"
-          title="Enterprise challenges. Real-world experience."
-          description="A progression from hands-on engineering to technical leadership, supporting complex Microsoft business application environments."
-        />
-        <div className="experience-layout">
-          <div>
-            <div className="experience-company">Teknowledge</div>
-            <p className="experience-partner">Microsoft Technology Partner</p>
-            <span className="experience-label">
-              <BriefcaseBusiness size={12} />
-              Engineering → Technical leadership
-            </span>
-          </div>
-          <div className="experience-list">
-            {experience.map((role) => (
-              <article key={role.title} className="experience-entry">
-                <h3>{role.title}</h3>
-                <p className="subtitle">{role.subtitle}</p>
-                <ul>
-                  {role.items.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              </article>
-            ))}
-          </div>
-        </div>
-        <div className="metrics">
-          <div className="metric">
-            <strong>
-              700<span className="inline! text-primary! text-3xl!">+</span>
-            </strong>
-            <span>
-              Enterprise Dynamics 365
-              <br />
-              production incidents resolved
-            </span>
-          </div>
-          <div className="metric">
-            <strong>
-              300<span className="inline! text-primary! text-3xl!">+</span>
-            </strong>
-            <span>
-              Complex Microsoft Engineering
-              <br />
-              escalations managed
-            </span>
-          </div>
-          <div className="metric">
-            <strong>8</strong>
-            <span>
-              Engineers led and supported
-              <br />
-              as Deputy Technical Lead
-            </span>
-          </div>
-        </div>
-        <div className="awards">
-          <span>
-            <Award size={16} />
-            Outstanding Engineer Achievement
-          </span>
-          <span>
-            <Award size={16} />
-            Best Performer Award
-          </span>
-          <span>Recognition for engineering contribution and customer support performance.</span>
         </div>
       </div>
     </section>
