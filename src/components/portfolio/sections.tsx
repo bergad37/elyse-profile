@@ -407,7 +407,7 @@ export function About() {
                   Connect on LinkedIn <ArrowUpRight />
                 </a>
               </Button>
-              {profile.cvUrl && (
+              {profile.showCv && profile.cvUrl && (
                 <Button asChild variant="link" className="p-0">
                   <a href={profile.cvUrl} download="Mutaganda_Elysee_CV.pdf">
                     <Download />

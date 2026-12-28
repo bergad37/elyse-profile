@@ -9,6 +9,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/mutagandaelysee",
   email: "mutagandaelysee2@gmail.com",
   cvUrl: cvAsset.url,
+  showCv: false,
   photoUrl: portraitAsset.url,
   availability: "Let’s discuss your next project",
 };
